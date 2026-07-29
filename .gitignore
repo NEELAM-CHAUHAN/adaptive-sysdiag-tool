@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.sysdiag_config.json
+.sysdiag_history.jsonl
+*.log
+report.txt
+report.json
+report.md
